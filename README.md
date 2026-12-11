@@ -49,7 +49,11 @@ Google Play에서 Android 1.0.5를 설치하거나 업데이트할 수 있습니
 
 ## 복구 진행 상황
 
-아래 표는 출시 전 복구 과정에서 확인한 항목과 해당 시험 환경을 기록합니다.
+출시 후 남은 운영 검증은 과거 Google 계정의 진행도와 No Ads 구매 권한 복원입니다.
+
+### 출시 전 기록 · 2026년 10월
+
+아래 표와 검증 계획은 당시의 작업 환경과 진행 상태를 설명합니다.
 
 | 확인한 내용 | 근거 |
 | --- | --- |
@@ -60,7 +64,7 @@ Google Play에서 Android 1.0.5를 설치하거나 업데이트할 수 있습니
 | 통합 Editor 896개 중895통과·Pipeline 오류1건, 영향2사례 별도 재검증 통과 | [실패 원인·재검증·한계](docs/revival/integration-editor-20261023.ko.md) |
 | 새 일반 오프라인 APK의 정확한 설치물 대조와 LD Main/Game 왕복·오류0 | [전달 후보 검증](docs/revival/gameplay-delivery-20261023.ko.md) |
 
-출시 후에는 과거 Google 계정의 진행도와 No Ads 구매 권한 복원 확인이 남아 있습니다. 출시 전 [준비 순서](docs/revival/release-readiness-20261023.ko.md)와 [시험 이력](docs/revival/recovery-execution-backlog.ko.md)을 함께 보관합니다.
+운영 광고·개인정보 자료와 최종 제공판 신고 대조, 운영 서명 AAB·Play 전달물·실제 기기/스토어 검증은 남아 있습니다. LD플레이어의 Android14·ARM64 번역·4KB 결과를 실제 ARM64·16KB 실행으로 계산하지 않습니다. 현재 남은 순서는 [main 이후 출시 준비](docs/revival/release-readiness-20261023.ko.md), 과거 실행 이력은 [전체 실행 목록](docs/revival/recovery-execution-backlog.ko.md)에서 확인할 수 있습니다.
 
 개발 기준은 **Unity 6000.3.25f1 · Android min API 25 / target API 36 · ARM64**입니다. [도구 잠금](tools/revival/toolchain.json)과 [UPM 잠금](Packages/packages-lock.json)을 따릅니다. **CI/CD는 보류 중**이며 기존 App Center 설정을 보존합니다.
 
