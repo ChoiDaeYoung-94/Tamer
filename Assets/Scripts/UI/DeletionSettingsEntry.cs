@@ -25,7 +25,7 @@ namespace AD
             view.Build(font, () => manager.RequestClosePopup(panel.gameObject));
             var policy = DeletionView.Button("PrivacyPolicy", view.Message.transform.parent, "개인정보처리방침", font);
             policy.transform.SetSiblingIndex(view.Message.transform.GetSiblingIndex());
-            policy.onClick.AddListener(() => Application.OpenURL("https://github.com/ChoiDaeYoung-94/Tamer#개인정보처리방침"));
+            policy.onClick.AddListener(() => Application.OpenURL("https://github.com/ChoiDaeYoung-94/ChoiDaeYoung-94/blob/main/docs/policies/monster-tamer-privacy.md"));
             var age = DeletionView.Button("AgeChoice", view.Message.transform.parent, "연령대 다시 선택", font);
             age.transform.SetSiblingIndex(view.Message.transform.GetSiblingIndex() + 1);
             age.onClick.AddListener(() => manager.GetComponent<AgeChoicePresenter>()?.Open());
