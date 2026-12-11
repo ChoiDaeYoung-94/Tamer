@@ -12,7 +12,7 @@
 
 **[앱 삭제 후에도 계정 및 관련 데이터 삭제 요청하기](docs/account-deletion.ko.md)** — Monster Tamer 이용자는 기존 문의 이메일로 삭제를 요청할 수 있습니다.
 
-복구 진행 상황과 다음 작업은 [최신 복구 현황](docs/revival/current-recovery-status.ko.md)에서 확인하실 수 있습니다.
+**Android 1.0.5 출시.** 2026년 12월 11일 Google Play에 버전 코드 34를 전체 출시했습니다. 출시판의 사냥터와 마을 화면은 [Quad D 게임 소개](https://github.com/ChoiDaeYoung-94/ChoiDaeYoung-94/blob/main/docs/games/monster-tamer.md)에서 보실 수 있습니다.
 
 ## 어떤 게임인가요?
 
@@ -36,31 +36,31 @@ Unity로 제작했으며, [WildTamer](https://play.google.com/store/apps/details
 
 [▶ Monster Tamer 플레이 영상 재생](https://github.com/user-attachments/assets/243e5193-5e8f-4966-8b98-c724b62767dd)
 
-기존에 공개한 약 2분 35초 영상으로 캐릭터 선택과 마을 플레이를 확인할 수 있습니다. 현재 복구 중인 개발 빌드와 화면·동작이 다를 수 있습니다.
+이전 버전의 약 2분 35초 영상으로 캐릭터 선택과 마을 플레이를 확인할 수 있습니다.
 
 ## 다운로드
 
 **[Google Play에서 Monster Tamer 확인하기](https://play.google.com/store/apps/details?id=com.AeDeong.MonsterTamer)**
 
-Monster Tamer의 기존 공개 스토어 페이지입니다. 설치 가능 여부는 해당 페이지에서 사용 중인 기기로 확인해 주세요. 현재 복구 빌드의 공개 배포는 아직 완료되지 않았으며, 이 저장소의 개발·내부 테스트 APK는 일반 다운로드로 제공하지 않습니다.
+Google Play에서 Android 1.0.5를 설치하거나 업데이트할 수 있습니다. 처음 시작할 때는 손님 플레이를 선택할 수 있으며, 이전 Google Play Games 이용자는 기존 계정으로 로그인하세요.
 
 <details>
 <summary><strong>개발 환경·복구 진행 상황·기여 안내</strong></summary>
 
 ## 복구 진행 상황
 
-게임 복구와 실제 기기 검증을 진행 중입니다. 아래 결과는 각 문서에 명시된 소스·격리 앱 기준이며 운영 서비스 전체의 검증 완료를 뜻하지 않습니다.
+아래 표는 출시 전 복구 과정에서 확인한 항목과 해당 시험 환경을 기록합니다.
 
 | 확인한 내용 | 근거 |
 | --- | --- |
-| 계정·저장·구매 복구 및 게임플레이 변경의 main 통합, 중복 통합 PR 정리 | [최신 복구 현황](docs/revival/current-recovery-status.ko.md) |
+| 계정·저장·구매 복구 및 게임플레이 변경의 main 통합, 중복 통합 PR 정리 | [출시 전 복구 기록](docs/revival/current-recovery-status.ko.md) |
 | 실제 포획·동료 추가·사망/복귀, 장비 구매·캐릭터 선택·재시작 | [게임플레이 근거와 남은 순서](docs/revival/release-readiness-20261023.ko.md) |
 | 격리 시험32의 기존 구매 복원, No Ads 저장·재인증·재시작 유지 | [스토어·구매 검증](docs/revival/iap-test-bundle.ko.md) |
 | 샘플 광고 보상 후 Home 복귀, 보상 1회·BGM 복귀, 일반 release 광고 요청 차단 | [광고 검증](docs/revival/families-ad-followup-20260914.ko.md) |
 | 통합 Editor 896개 중895통과·Pipeline 오류1건, 영향2사례 별도 재검증 통과 | [실패 원인·재검증·한계](docs/revival/integration-editor-20261023.ko.md) |
 | 새 일반 오프라인 APK의 정확한 설치물 대조와 LD Main/Game 왕복·오류0 | [전달 후보 검증](docs/revival/gameplay-delivery-20261023.ko.md) |
 
-운영 광고·개인정보 자료와 최종 제공판 신고 대조, 운영 서명 AAB·Play 전달물·실제 기기/스토어 검증은 남아 있습니다. LD플레이어의 Android14·ARM64 번역·4KB 결과를 실제 ARM64·16KB 실행으로 계산하지 않습니다. 현재 남은 순서는 [main 이후 출시 준비](docs/revival/release-readiness-20261023.ko.md), 과거 실행 이력은 [전체 실행 목록](docs/revival/recovery-execution-backlog.ko.md)에서 확인할 수 있습니다.
+출시 후에는 과거 Google 계정의 진행도와 No Ads 구매 권한 복원 확인이 남아 있습니다. 출시 전 [준비 순서](docs/revival/release-readiness-20261023.ko.md)와 [시험 이력](docs/revival/recovery-execution-backlog.ko.md)을 함께 보관합니다.
 
 개발 기준은 **Unity 6000.3.25f1 · Android min API 25 / target API 36 · ARM64**입니다. [도구 잠금](tools/revival/toolchain.json)과 [UPM 잠금](Packages/packages-lock.json)을 따릅니다. **CI/CD는 보류 중**이며 기존 App Center 설정을 보존합니다.
 
